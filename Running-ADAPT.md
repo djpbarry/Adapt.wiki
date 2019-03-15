@@ -1,5 +1,3 @@
-## Running ADAPT
-
 **ADAPT is designed to analyse greyscale image stacks - colour images should be split into their constituent channels prior to analysis.**
 
 Prior to running ADAPT, the user may specify the location of cells in the cytoplasmic channel manually by using ImageJ's [multi-point tool](http://rsbweb.nih.gov/ij/docs/guide/146-19.html):
