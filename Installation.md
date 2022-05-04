@@ -1,1 +1,6 @@
-Run the Fiji updater by following the instructions [here](http://fiji.sc/How_to_follow_a_3rd_party_update_site) and look for "CALM" under the list of update sites. The command _CALM > Adapt > Analyse Movie_ should then be visible under the _Plugins_ menu.
+Run the Fiji updater by following the instructions [here](http://fiji.sc/How_to_follow_a_3rd_party_update_site) and enable the following update sites:
+
+* CALM
+* IJPB-plugins
+
+After restarting FIJI, the command _Adapt > Analyse Movie_ should be visible under the _Plugins_ menu.
