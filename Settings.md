@@ -1,6 +1,6 @@
 ## Simple Settings
 
-![AdaptInterface](https://bitbucket.org/repo/XMER6z/images/717108844-ADBC_Interface.png)
+![AdaptInterface](https://github.com/djpbarry/Adapt/blob/master/content/UI_Simple.PNG)
 
 * **Auto Threshold:** Select to use automatic grey-level thresholding of images for cell segmentation. A separate threshold will be calculated for each frame.
 * **Grey Level Threshold:** Specify a constant threshold to apply to all frames if Auto Threshold is not selected.
@@ -14,7 +14,7 @@
 
 ## Advanced Settings
 
-![ADAPT_ADVANCED](https://bitbucket.org/repo/XMER6z/images/1864749295-ADAPT_ADVANCED.png)
+![AdaptInterface](https://github.com/djpbarry/Adapt/blob/master/content/UI_Advanced.PNG)
 
 * **Thresholding Method:** The algorithm used to automatically calculate a grey-level threshold for segmentation.
 * **Smoothing Filter Radius:** Set the width of the Gaussian filter used to de-noise individual cytosolic frames prior to segmentation.
@@ -25,9 +25,9 @@
 * **Visualisation Line Thickness:** Determines the width of lines in all output visualisations.
 * **Minimum/Maximum Display Velocity:** The upper/lower limits applied to velocity values in colour velocity maps.
 
-##Protrusion Analysis Settings
+## Protrusion Analysis Settings
 
-![ADAPT_PROTRUSION.png](https://bitbucket.org/repo/XMER6z/images/3779434643-ADAPT_PROTRUSION.png)
+![Protrusions](https://github.com/djpbarry/Adapt/blob/master/content/UI_Protrusions.PNG)
 
 * **Analyse Individual Protrusions:** Select to enable analysis of individual protrusions.
 * **Detect Blebs or Filopodia:** Self explanatory!
