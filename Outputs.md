@@ -2,9 +2,9 @@
 
 Depending on the settings used, ADAPT will produce output with the following approximate tree structure:
 
-![ADAPT_OUTPUT_TREE](https://bitbucket.org/repo/XMER6z/images/99154846-ADAPT_OUTPUT_TREE.png)
+![ADAPT_OUTPUT_TREE](https://github.com/djpbarry/Adapt/blob/master/content/Output_Folder_Structure.PNG)
 
-The first level in the directory tree, which will be referred to as the parent directory, corresponds to the name of the input file used as the cytoplasmic/reference channel (in this case, "cyto_Output"). For each input file (or pair of input files, if a corresponding signal channel was specified), outputs are grouped into population-level and cell-level. The population-level outputs are contained in the parent directory. The levels below this (for example, "0_Output"), which will be referred to as child directories, correspond to the individual cells detected in this input file.
+The first level in the directory tree, which will be referred to as the parent directory, corresponds to the name of the input file used as the cytoplasmic/reference channel (in this case, "ADAPT_Test_Data"). For each input file (or pair of input files, if a corresponding signal channel was specified), outputs are grouped into population-level and cell-level. The population-level outputs are contained in the parent directory. The levels below this (for example, "0_Output"), which will be referred to as child directories, correspond to the individual cells detected in this input file.
 
 ## Population-Level Outputs
 
