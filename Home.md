@@ -3,7 +3,7 @@
 # ADAPT documentation has moved
 
 > [!WARNING]
-> The ADAPT documentation now lives at <https://adapt.readthedocs.io/>. Please update your bookmarks — this wiki is no longer maintained.
+> The ADAPT documentation now lives at <https://adapt-docs.readthedocs.io>. Please update your bookmarks — this wiki is no longer maintained.
 
 ADAPT (**A**utomated **D**etection and **A**nalysis of **P**ro**T**rusions) is a plug-in developed for the [ImageJ/FIJI](http://fiji.sc/) platform to automatically detect and analyse cell migration and morphodynamics. The program provides whole-cell analysis of multiple cells, while also returning data on individual membrane protrusion events. The plug-in accepts as input one or two image stacks and outputs a variety of data, detailed below. ADAPT may also be run in batch mode. For the full algorithmic details of ADAPT, please consult the following publication:
 
